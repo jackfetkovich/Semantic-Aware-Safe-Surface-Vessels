@@ -24,6 +24,8 @@ find_package(rosidl_default_generators REQUIRED)
 add_executable(gps_subscriber src/gps_subscriber.cpp)
 add_executable(state_estimator src/state_estimator.cpp)
 add_executable(thrust_allocator src/thrust_allocator.cpp)
+add_executable(pid_controller src/pid_controller.cpp)
+add_executable(waypoint_manager src/waypoint_manager.cpp)
 
 ament_target_dependencies(gps_subscriber
   rclcpp
@@ -43,10 +45,21 @@ ament_target_dependencies(thrust_allocator
   std_msgs
 )
 
+ament_target_dependencies(pid_controller
+  rclcpp
+  std_msgs
+)
+
+ament_target_dependencies(waypoint_manager
+  rclcpp
+)
+
 install(TARGETS
   gps_subscriber
   state_estimator
   thrust_allocator
+  pid_controller
+  waypoint_manager
   DESTINATION lib/${PROJECT_NAME})
 
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -61,6 +74,8 @@ rosidl_get_typesupport_target(cpp_typesupport_target
 
 target_link_libraries(state_estimator "${cpp_typesupport_target}")
 target_link_libraries(thrust_allocator "${cpp_typesupport_target}")
+target_link_libraries(pid_controller "${cpp_typesupport_target}")
+target_link_libraries(waypoint_manager "${cpp_typesupport_target}")
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
