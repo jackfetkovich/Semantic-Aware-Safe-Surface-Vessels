@@ -17,6 +17,42 @@ find_package(tf2 REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
+
+
+
+
+# Find Gurobi installation
+if(NOT DEFINED ENV{GUROBI_HOME})
+    message(FATAL_ERROR "GUROBI_HOME is not set")
+endif()
+
+set(GUROBI_HOME "$ENV{GUROBI_HOME}")
+
+find_path(GUROBI_INCLUDE_DIR
+    NAMES gurobi_c++.h
+    PATHS "${GUROBI_HOME}/include"
+    NO_DEFAULT_PATH
+    REQUIRED
+)
+
+find_library(GUROBI_CXX_LIBRARY
+    NAMES gurobi_c++
+    PATHS "${GUROBI_HOME}/lib"
+    NO_DEFAULT_PATH
+    REQUIRED
+)
+
+find_library(GUROBI_C_LIBRARY
+    NAMES gurobi140 gurobi130 gurobi120 gurobi110 gurobi100
+    PATHS "${GUROBI_HOME}/lib"
+    NO_DEFAULT_PATH
+    REQUIRED
+)
+
+
+
+
+
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
@@ -26,6 +62,13 @@ add_executable(state_estimator src/state_estimator.cpp)
 add_executable(thrust_allocator src/thrust_allocator.cpp)
 add_executable(pid_controller src/pid_controller.cpp)
 add_executable(waypoint_manager src/waypoint_manager.cpp)
+add_executable(safe_controller src/safe_controller.cpp src/safety_filter.cpp)
+
+# Header directories
+target_include_directories(safe_controller PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/include
+    ${GUROBI_INCLUDE_DIR}
+)
 
 ament_target_dependencies(gps_subscriber
   rclcpp
@@ -50,6 +93,14 @@ ament_target_dependencies(pid_controller
   std_msgs
 )
 
+ament_target_dependencies(safe_controller
+  rclcpp
+  std_msgs
+  tf2_msgs
+  tf2
+  nav_msgs
+)
+
 ament_target_dependencies(waypoint_manager
   rclcpp
 )
@@ -60,6 +111,7 @@ install(TARGETS
   thrust_allocator
   pid_controller
   waypoint_manager
+  safe_controller
   DESTINATION lib/${PROJECT_NAME})
 
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -72,10 +124,17 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 rosidl_get_typesupport_target(cpp_typesupport_target
   ${PROJECT_NAME} rosidl_typesupport_cpp)
 
+
+target_link_libraries(safe_controller
+    ${GUROBI_CXX_LIBRARY}
+    ${GUROBI_C_LIBRARY}
+)
+
 target_link_libraries(state_estimator "${cpp_typesupport_target}")
 target_link_libraries(thrust_allocator "${cpp_typesupport_target}")
 target_link_libraries(pid_controller "${cpp_typesupport_target}")
 target_link_libraries(waypoint_manager "${cpp_typesupport_target}")
+target_link_libraries(safe_controller "${cpp_typesupport_target}")
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)

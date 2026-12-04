@@ -48,6 +48,10 @@ def generate_launch_description():
         ),
         Node(
             package='asv_control',
+            executable='safe_controller',
+        ),
+        Node(
+            package='asv_control',
             executable='waypoint_manager',
             parameters=[{
                 'waypoints': ParameterValue(LaunchConfiguration('waypoints'), value_type=List[float]),

@@ -27,7 +27,7 @@ class ThrustAllocator : public rclcpp::Node {
             u.setZero();
 
             tau_sub = this->create_subscription<asv_control::msg::Tau>(
-                "/control/tau", 10, std::bind(&ThrustAllocator::thrust_cb, this, _1)
+                "/control/tau_safe", 10, std::bind(&ThrustAllocator::thrust_cb, this, _1)
             );
             right_thrust_pub = this->create_publisher<std_msgs::msg::Float64>("/wamv/thrusters/right/thrust", 10);
             left_thrust_pub = this->create_publisher<std_msgs::msg::Float64>("/wamv/thrusters/left/thrust", 10);
