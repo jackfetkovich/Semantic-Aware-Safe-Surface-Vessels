@@ -17,7 +17,10 @@ find_package(tf2 REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
-
+find_package(OpenCV REQUIRED COMPONENTS core imgproc imgcodecs)
+find_package(CURL REQUIRED)
+find_package(nlohmann_json REQUIRED)
+find_package(cv_bridge REQUIRED)
 
 
 
@@ -49,10 +52,6 @@ find_library(GUROBI_C_LIBRARY
     REQUIRED
 )
 
-
-
-
-
 # uncomment the following section in order to fill in
 # further dependencies manually.
 # find_package(<dependency> REQUIRED)
@@ -63,12 +62,17 @@ add_executable(thrust_allocator src/thrust_allocator.cpp)
 add_executable(pid_controller src/pid_controller.cpp)
 add_executable(waypoint_manager src/waypoint_manager.cpp)
 add_executable(safe_controller src/safe_controller.cpp src/safety_filter.cpp)
+add_executable(gemma_vision_node src/gemma_vision_node.cpp)
 
 # Header directories
 target_include_directories(safe_controller PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/include
     ${GUROBI_INCLUDE_DIR}
 )
+
+target_include_directories(gemma_vision_node PRIVATE ${OpenCV_INCLUDE_DIRS})
+
+
 
 ament_target_dependencies(gps_subscriber
   rclcpp
@@ -105,6 +109,11 @@ ament_target_dependencies(waypoint_manager
   rclcpp
 )
 
+ament_target_dependencies(gemma_vision_node 
+  rclcpp sensor_msgs 
+  std_msgs 
+  cv_bridge)
+
 install(TARGETS
   gps_subscriber
   state_estimator
@@ -112,6 +121,7 @@ install(TARGETS
   pid_controller
   waypoint_manager
   safe_controller
+  gemma_vision_node
   DESTINATION lib/${PROJECT_NAME})
 
 rosidl_generate_interfaces(${PROJECT_NAME}
@@ -119,6 +129,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/WorldRelativeState.msg"
   "msg/GoalWaypoint.msg"
   "msg/Tau.msg"
+  "msg/ObstacleDanger.msg"
 )
 
 rosidl_get_typesupport_target(cpp_typesupport_target
@@ -135,6 +146,8 @@ target_link_libraries(thrust_allocator "${cpp_typesupport_target}")
 target_link_libraries(pid_controller "${cpp_typesupport_target}")
 target_link_libraries(waypoint_manager "${cpp_typesupport_target}")
 target_link_libraries(safe_controller "${cpp_typesupport_target}")
+target_link_libraries(gemma_vision_node "${cpp_typesupport_target}")
+target_link_libraries(gemma_vision_node ${OpenCV_LIBS} CURL::libcurl nlohmann_json::nlohmann_json)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
