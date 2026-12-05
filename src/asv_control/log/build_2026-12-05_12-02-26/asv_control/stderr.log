@@ -1,0 +1,4 @@
+[01m[K/home/jfetko/bard/vlm-cbf/src/asv_control/src/state_estimator.cpp:[m[K In member function ‘[01m[Kvoid StateEstimator::[01;32m[Kimu_callback[m[K(const sensor_msgs::msg::Imu&)[m[K’:
+[01m[K/home/jfetko/bard/vlm-cbf/src/asv_control/src/state_estimator.cpp:33:56:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K-Wunused-parameter[m[K]
+   33 |         void imu_callback([01;35m[Kconst sensor_msgs::msg::Imu &msg[m[K) {
+      |                           [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K

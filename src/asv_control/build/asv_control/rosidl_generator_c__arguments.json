@@ -1,0 +1,52 @@
+{
+  "package_name": "asv_control",
+  "output_dir": "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_c/asv_control",
+  "template_dir": "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource",
+  "idl_tuples": [
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/BodyVelocities.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/WorldRelativeState.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/GoalWaypoint.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/Tau.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/ObstacleDanger.idl"
+  ],
+  "ros_interface_files": [
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/msg/BodyVelocities.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/msg/WorldRelativeState.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/msg/GoalWaypoint.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/msg/Tau.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/msg/ObstacleDanger.msg"
+  ],
+  "target_dependencies": [
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/python3.12/site-packages/rosidl_generator_c/__init__.py",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/action__type_support.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/action__type_support.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/empty__description.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/full__description.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__description.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__functions.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__functions.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__struct.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__type_support.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/idl__type_support.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/msg__functions.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/msg__functions.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/msg__struct.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/msg__type_support.h.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/srv__type_support.c.em",
+    "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../resource/srv__type_support.h.em",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/BodyVelocities.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/WorldRelativeState.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/GoalWaypoint.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/Tau.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/ObstacleDanger.idl"
+  ],
+  "type_description_tuples": [
+    "msg/BodyVelocities.idl:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control/msg/BodyVelocities.json",
+    "msg/WorldRelativeState.idl:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control/msg/WorldRelativeState.json",
+    "msg/GoalWaypoint.idl:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control/msg/GoalWaypoint.json",
+    "msg/Tau.idl:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control/msg/Tau.json",
+    "msg/ObstacleDanger.idl:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control/msg/ObstacleDanger.json"
+  ]
+}

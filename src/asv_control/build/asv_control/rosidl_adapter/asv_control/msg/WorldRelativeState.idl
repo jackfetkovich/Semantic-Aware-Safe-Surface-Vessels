@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asv_control/msg/WorldRelativeState.msg
+// generated code does not contain a copyright notice
+
+
+module asv_control {
+  module msg {
+    struct WorldRelativeState {
+      double x;
+
+      double y;
+
+      double theta;
+
+      double x_dot;
+
+      double y_dot;
+
+      double theta_dot;
+    };
+  };
+};

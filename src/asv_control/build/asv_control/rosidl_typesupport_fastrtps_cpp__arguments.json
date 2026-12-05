@@ -1,0 +1,27 @@
+{
+  "package_name": "asv_control",
+  "output_dir": "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_typesupport_fastrtps_cpp/asv_control",
+  "template_dir": "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource",
+  "idl_tuples": [
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/BodyVelocities.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/WorldRelativeState.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/GoalWaypoint.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/Tau.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/ObstacleDanger.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/jazzy/lib/rosidl_typesupport_fastrtps_cpp/rosidl_typesupport_fastrtps_cpp",
+    "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_typesupport_fastrtps_cpp/__init__.py",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/idl__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/idl__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/msg__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/msg__type_support.cpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/srv__rosidl_typesupport_fastrtps_cpp.hpp.em",
+    "/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/resource/srv__type_support.cpp.em",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/BodyVelocities.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/WorldRelativeState.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/GoalWaypoint.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/Tau.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control/msg/ObstacleDanger.idl"
+  ]
+}

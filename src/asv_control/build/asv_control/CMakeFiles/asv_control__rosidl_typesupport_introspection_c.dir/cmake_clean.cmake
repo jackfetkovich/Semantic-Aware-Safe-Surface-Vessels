@@ -1,0 +1,29 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/body_velocities__type_support.c.o"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/body_velocities__type_support.c.o.d"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/goal_waypoint__type_support.c.o"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/goal_waypoint__type_support.c.o.d"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/obstacle_danger__type_support.c.o"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/obstacle_danger__type_support.c.o.d"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/tau__type_support.c.o"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/tau__type_support.c.o.d"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/world_relative_state__type_support.c.o"
+  "CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/world_relative_state__type_support.c.o.d"
+  "libasv_control__rosidl_typesupport_introspection_c.pdb"
+  "libasv_control__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/body_velocities__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/body_velocities__type_support.c"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/goal_waypoint__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/goal_waypoint__type_support.c"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/obstacle_danger__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/obstacle_danger__type_support.c"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/tau__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/tau__type_support.c"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/world_relative_state__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/asv_control/msg/detail/world_relative_state__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

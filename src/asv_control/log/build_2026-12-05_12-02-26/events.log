@@ -1,0 +1,642 @@
+[0.000000] (-) TimerEvent: {}
+[0.000235] (asv_control) JobQueued: {'identifier': 'asv_control', 'dependencies': OrderedDict()}
+[0.000291] (asv_control) JobStarted: {'identifier': 'asv_control'}
+[0.005893] (asv_control) JobProgress: {'identifier': 'asv_control', 'progress': 'cmake'}
+[0.006333] (asv_control) Command: {'cmd': ['/usr/bin/cmake', '/home/jfetko/bard/vlm-cbf/src/asv_control', '-DCMAKE_INSTALL_PREFIX=/home/jfetko/bard/vlm-cbf/src/asv_control/install'], 'cwd': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/4697-0-pop-os_TIME67268', 'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/jfetko/bard/vlm-cbf/install/lib', 'USER': 'jfetko', 'GZ_SIM_RESOURCE_PATH': '/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models/tmp:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_phase2:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_practice:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds:/home/jfetko/bard/vlm-cbf/install/share/wamv_description/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gazebo/models:/home/jfetko/bard/vlm-cbf/install/share/:/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'STM32CubeMX_PATH': '/home/jfetko/STM32CubeMX', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jfetko/bard/vlm-cbf/install/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib::/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib', 'HOME': '/home/jfetko', 'OLDPWD': '/home/jfetko/bard/vlm-cbf/src', 'LESS': '-R', 'DESKTOP_SESSION': 'gnome', 'NVM_BIN': '/home/jfetko/.nvm/versions/node/v22.16.0/bin', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ZSH': '/home/jfetko/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'NVM_INC': '/home/jfetko/.nvm/versions/node/v22.16.0/include/node', 'GRB_LICENSE_FILE': '/home/jfetko/gurobi.lic', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '4267', 'SYSTEMD_EXEC_PID': '4697', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5651', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'NVM_DIR': '/home/jfetko/.nvm', 'QT_QPA_PLATFORMTHEME': 'qt5ct', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install', 'LOGNAME': 'jfetko', 'JOURNAL_STREAM': '10:40078', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'jfetko', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.nvm/versions/node/v22.16.0/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.juliaup/bin:/usr/lib/ccache:/home/jfetko/aerpaw/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/jfetko/.cargo/bin:/home/jfetko/.local/bin:/home/jfetko/bin:/home/jfetko/tools/nvim-linux64/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin', 'SESSION_MANAGER': 'local/pop-os:@/tmp/.ICE-unix/4652,unix/pop-os:/tmp/.ICE-unix/4652', 'INVOCATION_ID': '61f8c7e0931e4c46b34e0c986f42e8f9', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'XDG_SESSION_DESKTOP': 'gnome', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy', 'TERMINATOR_UUID': 'urn:uuid:9fab84b9-f7b2-4057-b731-7df8890b864e', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'P9K_SSH': '0', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'XDG_DATA_DIRS': '/usr/share/gnome:/home/jfetko/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-gnome:/etc/xdg', '_P9K_TTY': '/dev/pts/0', 'NVM_CD_FLAGS': '-q', 'GUROBI_HOME': '/opt/gurobi1300/linux64', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/jfetko/bard/vlm-cbf/install/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.083008] (asv_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099574] (-) TimerEvent: {}
+[0.150391] (asv_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.170317] (asv_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199704] (-) TimerEvent: {}
+[0.243767] (asv_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.250974] (asv_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/lib/ccache/cc - skipped\n'}
+[0.251320] (asv_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.251739] (asv_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.264670] (asv_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299796] (-) TimerEvent: {}
+[0.382371] (asv_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.393708] (asv_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped\n'}
+[0.394005] (asv_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.394530] (asv_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.398689] (asv_control) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.399883] (-) TimerEvent: {}
+[0.500055] (-) TimerEvent: {}
+[0.600282] (-) TimerEvent: {}
+[0.658501] (asv_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.700418] (-) TimerEvent: {}
+[0.757705] (asv_control) StdoutLine: {'line': b'-- Found rclcpp: 28.1.22 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.793120] (asv_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.800510] (-) TimerEvent: {}
+[0.804025] (asv_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.9 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.817203] (asv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.831322] (asv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.892256] (asv_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.894777] (asv_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.4 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900686] (-) TimerEvent: {}
+[0.996377] (asv_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[1.000749] (-) TimerEvent: {}
+[1.023652] (asv_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[1.052328] (asv_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.100850] (-) TimerEvent: {}
+[1.123888] (asv_control) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.8 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[1.170024] (asv_control) StdoutLine: {'line': b'-- Found tf2_msgs: 0.36.23 (/opt/ros/jazzy/share/tf2_msgs/cmake)\n'}
+[1.201023] (-) TimerEvent: {}
+[1.216089] (asv_control) StdoutLine: {'line': b'-- Found tf2: 0.36.23 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[1.219460] (asv_control) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.8 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[1.236174] (asv_control) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.1 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.248581] (asv_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.9 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.254745] (asv_control) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.6.0") found components: core imgproc imgcodecs \n'}
+[1.301136] (-) TimerEvent: {}
+[1.347047] (asv_control) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "8.5.0")  \n'}
+[1.352898] (asv_control) StdoutLine: {'line': b'-- Found nlohmann_json: /usr/share/cmake/nlohmann_json/nlohmann_jsonConfig.cmake (found version "3.11.3") \n'}
+[1.355581] (asv_control) StdoutLine: {'line': b'-- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)\n'}
+[1.401245] (-) TimerEvent: {}
+[1.501547] (-) TimerEvent: {}
+[1.601775] (-) TimerEvent: {}
+[1.701977] (-) TimerEvent: {}
+[1.802163] (-) TimerEvent: {}
+[1.902368] (-) TimerEvent: {}
+[2.002548] (-) TimerEvent: {}
+[2.102768] (-) TimerEvent: {}
+[2.202975] (-) TimerEvent: {}
+[2.303145] (-) TimerEvent: {}
+[2.306927] (asv_control) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.2 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[2.403264] (-) TimerEvent: {}
+[2.503460] (-) TimerEvent: {}
+[2.603698] (-) TimerEvent: {}
+[2.703879] (-) TimerEvent: {}
+[2.804080] (-) TimerEvent: {}
+[2.904282] (-) TimerEvent: {}
+[3.004505] (-) TimerEvent: {}
+[3.104724] (-) TimerEvent: {}
+[3.204904] (-) TimerEvent: {}
+[3.305080] (-) TimerEvent: {}
+[3.405292] (-) TimerEvent: {}
+[3.505561] (-) TimerEvent: {}
+[3.572635] (asv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.605745] (-) TimerEvent: {}
+[3.705925] (-) TimerEvent: {}
+[3.806121] (-) TimerEvent: {}
+[3.906354] (-) TimerEvent: {}
+[4.006648] (-) TimerEvent: {}
+[4.086250] (asv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.088973] (asv_control) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[4.106815] (-) TimerEvent: {}
+[4.206975] (-) TimerEvent: {}
+[4.307192] (-) TimerEvent: {}
+[4.341627] (asv_control) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[4.407331] (-) TimerEvent: {}
+[4.507674] (-) TimerEvent: {}
+[4.607862] (-) TimerEvent: {}
+[4.708152] (-) TimerEvent: {}
+[4.808343] (-) TimerEvent: {}
+[4.908657] (-) TimerEvent: {}
+[4.996787] (asv_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[5.008909] (-) TimerEvent: {}
+[5.107665] (asv_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[5.108995] (-) TimerEvent: {}
+[5.110612] (asv_control) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[5.131761] (asv_control) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[5.132521] (asv_control) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/jfetko/bard/vlm-cbf/src/asv_control/include;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_c>;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_typesupport_fastrtps_c>;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_cpp>;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_typesupport_fastrtps_cpp>;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_typesupport_introspection_c>;$<BUILD_INTERFACE:/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_typesupport_introspection_cpp>;/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_c;/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_py\n'}
+[5.132697] (asv_control) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[5.133620] (asv_control) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[5.133817] (asv_control) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[5.135014] (asv_control) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[5.135966] (asv_control) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[5.139999] (asv_control) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[5.140163] (asv_control) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[5.141052] (asv_control) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[5.143041] (asv_control) StdoutLine: {'line': b'-- Configuring done (5.1s)\n'}
+[5.189886] (asv_control) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[5.204726] (asv_control) StdoutLine: {'line': b'-- Build files have been written to: /home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control\n'}
+[5.209095] (-) TimerEvent: {}
+[5.215919] (asv_control) CommandEnded: {'returncode': 0}
+[5.216341] (asv_control) JobProgress: {'identifier': 'asv_control', 'progress': 'build'}
+[5.216373] (asv_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', '--', '-j20', '-l20'], 'cwd': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/4697-0-pop-os_TIME67268', 'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/jfetko/bard/vlm-cbf/install/lib', 'USER': 'jfetko', 'GZ_SIM_RESOURCE_PATH': '/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models/tmp:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_phase2:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_practice:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds:/home/jfetko/bard/vlm-cbf/install/share/wamv_description/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gazebo/models:/home/jfetko/bard/vlm-cbf/install/share/:/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'STM32CubeMX_PATH': '/home/jfetko/STM32CubeMX', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jfetko/bard/vlm-cbf/install/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib::/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib', 'HOME': '/home/jfetko', 'OLDPWD': '/home/jfetko/bard/vlm-cbf/src', 'LESS': '-R', 'DESKTOP_SESSION': 'gnome', 'NVM_BIN': '/home/jfetko/.nvm/versions/node/v22.16.0/bin', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ZSH': '/home/jfetko/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'NVM_INC': '/home/jfetko/.nvm/versions/node/v22.16.0/include/node', 'GRB_LICENSE_FILE': '/home/jfetko/gurobi.lic', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '4267', 'SYSTEMD_EXEC_PID': '4697', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5651', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'NVM_DIR': '/home/jfetko/.nvm', 'QT_QPA_PLATFORMTHEME': 'qt5ct', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install', 'LOGNAME': 'jfetko', 'JOURNAL_STREAM': '10:40078', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'jfetko', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.nvm/versions/node/v22.16.0/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.juliaup/bin:/usr/lib/ccache:/home/jfetko/aerpaw/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/jfetko/.cargo/bin:/home/jfetko/.local/bin:/home/jfetko/bin:/home/jfetko/tools/nvim-linux64/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin', 'SESSION_MANAGER': 'local/pop-os:@/tmp/.ICE-unix/4652,unix/pop-os:/tmp/.ICE-unix/4652', 'INVOCATION_ID': '61f8c7e0931e4c46b34e0c986f42e8f9', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'XDG_SESSION_DESKTOP': 'gnome', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy', 'TERMINATOR_UUID': 'urn:uuid:9fab84b9-f7b2-4057-b731-7df8890b864e', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'P9K_SSH': '0', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'XDG_DATA_DIRS': '/usr/share/gnome:/home/jfetko/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-gnome:/etc/xdg', '_P9K_TTY': '/dev/pts/0', 'NVM_CD_FLAGS': '-q', 'GUROBI_HOME': '/opt/gurobi1300/linux64', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/jfetko/bard/vlm-cbf/install/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[5.276142] (asv_control) StdoutLine: {'line': b'[  1%] \x1b[32mBuilding CXX object CMakeFiles/gps_subscriber.dir/src/gps_subscriber.cpp.o\x1b[0m\n'}
+[5.278096] (asv_control) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[5.280346] (asv_control) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[5.290533] (asv_control) StdoutLine: {'line': b'[  3%] Built target ament_cmake_python_copy_asv_control\n'}
+[5.300606] (asv_control) StdoutLine: {'line': b'[  4%] \x1b[32m\x1b[1mLinking CXX executable gps_subscriber\x1b[0m\n'}
+[5.309189] (-) TimerEvent: {}
+[5.409430] (-) TimerEvent: {}
+[5.441644] (asv_control) StdoutLine: {'line': b'running egg_info\n'}
+[5.442184] (asv_control) StdoutLine: {'line': b'[  4%] Built target asv_control__rosidl_generator_type_description\n'}
+[5.442348] (asv_control) StdoutLine: {'line': b'creating asv_control.egg-info\n'}
+[5.451960] (asv_control) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.454313] (asv_control) StdoutLine: {'line': b'writing asv_control.egg-info/PKG-INFO\n'}
+[5.454535] (asv_control) StdoutLine: {'line': b'writing dependency_links to asv_control.egg-info/dependency_links.txt\n'}
+[5.454667] (asv_control) StdoutLine: {'line': b'writing top-level names to asv_control.egg-info/top_level.txt\n'}
+[5.454793] (asv_control) StdoutLine: {'line': b"writing manifest file 'asv_control.egg-info/SOURCES.txt'\n"}
+[5.458303] (asv_control) StdoutLine: {'line': b'[  5%] Built target asv_control__rs\n'}
+[5.463506] (asv_control) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.490110] (asv_control) StdoutLine: {'line': b"reading manifest file 'asv_control.egg-info/SOURCES.txt'\n"}
+[5.490416] (asv_control) StdoutLine: {'line': b"writing manifest file 'asv_control.egg-info/SOURCES.txt'\n"}
+[5.494649] (asv_control) StdoutLine: {'line': b'[  6%] Built target gps_subscriber\n'}
+[5.509646] (-) TimerEvent: {}
+[5.511887] (asv_control) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_build_asv_control_egg\n'}
+[5.609842] (-) TimerEvent: {}
+[5.710117] (-) TimerEvent: {}
+[5.718788] (asv_control) StdoutLine: {'line': b'[  6%] Built target asv_control__cpp\n'}
+[5.766953] (asv_control) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/world_relative_state__functions.c.o\x1b[0m\n'}
+[5.769444] (asv_control) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/tau__functions.c.o\x1b[0m\n'}
+[5.769964] (asv_control) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/world_relative_state__type_support.c.o\x1b[0m\n'}
+[5.770055] (asv_control) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/tau__type_support.c.o\x1b[0m\n'}
+[5.770128] (asv_control) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/goal_waypoint__functions.c.o\x1b[0m\n'}
+[5.770198] (asv_control) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/goal_waypoint__description.c.o\x1b[0m\n'}
+[5.771256] (asv_control) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/body_velocities__description.c.o\x1b[0m\n'}
+[5.771488] (asv_control) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/body_velocities__functions.c.o\x1b[0m\n'}
+[5.772257] (asv_control) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/world_relative_state__description.c.o\x1b[0m\n'}
+[5.772462] (asv_control) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/body_velocities__type_support.c.o\x1b[0m\n'}
+[5.772568] (asv_control) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/obstacle_danger__type_support.c.o\x1b[0m\n'}
+[5.772670] (asv_control) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/obstacle_danger__functions.c.o\x1b[0m\n'}
+[5.773113] (asv_control) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/obstacle_danger__description.c.o\x1b[0m\n'}
+[5.774475] (asv_control) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/goal_waypoint__type_support.c.o\x1b[0m\n'}
+[5.775066] (asv_control) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_c.dir/rosidl_generator_c/asv_control/msg/detail/tau__description.c.o\x1b[0m\n'}
+[5.810221] (-) TimerEvent: {}
+[5.864466] (asv_control) StdoutLine: {'line': b'[ 24%] \x1b[32m\x1b[1mLinking C shared library libasv_control__rosidl_generator_c.so\x1b[0m\n'}
+[5.899635] (asv_control) StdoutLine: {'line': b'[ 24%] Built target asv_control__rosidl_generator_c\n'}
+[5.907389] (asv_control) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.907631] (asv_control) StdoutLine: {'line': b'[ 26%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.907863] (asv_control) StdoutLine: {'line': b'[ 27%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[5.909946] (asv_control) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[5.910282] (-) TimerEvent: {}
+[5.911352] (asv_control) StdoutLine: {'line': b'[ 30%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.911581] (asv_control) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.010511] (-) TimerEvent: {}
+[6.102492] (asv_control) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/asv_control/msg/world_relative_state__type_support.cpp.o\x1b[0m\n'}
+[6.102697] (asv_control) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asv_control/msg/body_velocities__type_support.cpp.o\x1b[0m\n'}
+[6.102792] (asv_control) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/asv_control/msg/obstacle_danger__type_support.cpp.o\x1b[0m\n'}
+[6.103422] (asv_control) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asv_control/msg/tau__type_support.cpp.o\x1b[0m\n'}
+[6.104128] (asv_control) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/asv_control/msg/body_velocities__type_support.cpp.o\x1b[0m\n'}
+[6.104330] (asv_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asv_control/msg/world_relative_state__type_support.cpp.o\x1b[0m\n'}
+[6.104621] (asv_control) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/asv_control/msg/goal_waypoint__type_support.cpp.o\x1b[0m\n'}
+[6.105959] (asv_control) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asv_control/msg/goal_waypoint__type_support.cpp.o\x1b[0m\n'}
+[6.106241] (asv_control) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/asv_control/msg/tau__type_support.cpp.o\x1b[0m\n'}
+[6.107840] (asv_control) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asv_control/msg/obstacle_danger__type_support.cpp.o\x1b[0m\n'}
+[6.110604] (-) TimerEvent: {}
+[6.119128] (asv_control) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asv_control/msg/detail/tau__type_support.cpp.o\x1b[0m\n'}
+[6.120252] (asv_control) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asv_control/msg/detail/body_velocities__type_support.cpp.o\x1b[0m\n'}
+[6.120423] (asv_control) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asv_control/msg/detail/goal_waypoint__type_support.cpp.o\x1b[0m\n'}
+[6.120842] (asv_control) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asv_control/msg/detail/obstacle_danger__type_support.cpp.o\x1b[0m\n'}
+[6.122050] (asv_control) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asv_control/msg/detail/world_relative_state__type_support.cpp.o\x1b[0m\n'}
+[6.135874] (asv_control) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/body_velocities__type_support.c.o\x1b[0m\n'}
+[6.136052] (asv_control) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/goal_waypoint__type_support.c.o\x1b[0m\n'}
+[6.136613] (asv_control) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/world_relative_state__type_support.c.o\x1b[0m\n'}
+[6.165647] (asv_control) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/tau__type_support.c.o\x1b[0m\n'}
+[6.173687] (asv_control) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asv_control/msg/detail/obstacle_danger__type_support.c.o\x1b[0m\n'}
+[6.195528] (asv_control) StdoutLine: {'line': b'[ 54%] \x1b[32m\x1b[1mLinking CXX shared library libasv_control__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.210721] (-) TimerEvent: {}
+[6.225456] (asv_control) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asv_control/msg/detail/world_relative_state__type_support_c.cpp.o\x1b[0m\n'}
+[6.225670] (asv_control) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asv_control/msg/detail/tau__type_support_c.cpp.o\x1b[0m\n'}
+[6.225758] (asv_control) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asv_control/msg/detail/body_velocities__type_support_c.cpp.o\x1b[0m\n'}
+[6.225983] (asv_control) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asv_control/msg/detail/obstacle_danger__type_support_c.cpp.o\x1b[0m\n'}
+[6.226098] (asv_control) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asv_control/msg/detail/goal_waypoint__type_support_c.cpp.o\x1b[0m\n'}
+[6.230876] (asv_control) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asv_control/msg/detail/dds_fastrtps/body_velocities__type_support.cpp.o\x1b[0m\n'}
+[6.231040] (asv_control) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking C shared library libasv_control__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.231885] (asv_control) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asv_control/msg/detail/dds_fastrtps/goal_waypoint__type_support.cpp.o\x1b[0m\n'}
+[6.232055] (asv_control) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asv_control/msg/detail/dds_fastrtps/world_relative_state__type_support.cpp.o\x1b[0m\n'}
+[6.240193] (asv_control) StdoutLine: {'line': b'[ 64%] Built target asv_control__rosidl_typesupport_c\n'}
+[6.249370] (asv_control) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asv_control/msg/detail/dds_fastrtps/tau__type_support.cpp.o\x1b[0m\n'}
+[6.268549] (asv_control) StdoutLine: {'line': b'[ 65%] Built target asv_control__rosidl_typesupport_introspection_c\n'}
+[6.278650] (asv_control) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/asv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asv_control/msg/detail/dds_fastrtps/obstacle_danger__type_support.cpp.o\x1b[0m\n'}
+[6.310798] (-) TimerEvent: {}
+[6.411789] (-) TimerEvent: {}
+[6.512069] (-) TimerEvent: {}
+[6.570270] (asv_control) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library libasv_control__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.609483] (asv_control) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking CXX shared library libasv_control__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.612175] (-) TimerEvent: {}
+[6.622235] (asv_control) StdoutLine: {'line': b'[ 68%] Built target asv_control__rosidl_typesupport_cpp\n'}
+[6.642848] (asv_control) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/safe_controller.dir/src/safe_controller.cpp.o\x1b[0m\n'}
+[6.643048] (asv_control) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/thrust_allocator.dir/src/thrust_allocator.cpp.o\x1b[0m\n'}
+[6.643564] (asv_control) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/state_estimator.dir/src/state_estimator.cpp.o\x1b[0m\n'}
+[6.646122] (asv_control) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/safe_controller.dir/src/safety_filter.cpp.o\x1b[0m\n'}
+[6.646328] (asv_control) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/gemma_vision_node.dir/src/gemma_vision_node.cpp.o\x1b[0m\n'}
+[6.646655] (asv_control) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/pid_controller.dir/src/pid_controller.cpp.o\x1b[0m\n'}
+[6.648611] (asv_control) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/waypoint_manager.dir/src/waypoint_manager.cpp.o\x1b[0m\n'}
+[6.663037] (asv_control) StdoutLine: {'line': b'[ 76%] Built target asv_control__rosidl_typesupport_introspection_cpp\n'}
+[6.712282] (-) TimerEvent: {}
+[6.812564] (-) TimerEvent: {}
+[6.829832] (asv_control) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libasv_control__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[6.846207] (asv_control) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libasv_control__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[6.889454] (asv_control) StdoutLine: {'line': b'[ 78%] Built target asv_control__rosidl_typesupport_fastrtps_c\n'}
+[6.906617] (asv_control) StdoutLine: {'line': b'[ 78%] Built target asv_control__rosidl_typesupport_fastrtps_cpp\n'}
+[6.912671] (-) TimerEvent: {}
+[6.930186] (asv_control) StdoutLine: {'line': b'[ 78%] Built target asv_control\n'}
+[6.956089] (asv_control) StdoutLine: {'line': b'[ 80%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.012875] (-) TimerEvent: {}
+[7.113156] (-) TimerEvent: {}
+[7.213450] (-) TimerEvent: {}
+[7.313864] (-) TimerEvent: {}
+[7.414143] (-) TimerEvent: {}
+[7.514450] (-) TimerEvent: {}
+[7.564088] (asv_control) StdoutLine: {'line': b'[ 80%] Built target asv_control__py\n'}
+[7.586096] (asv_control) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_py.dir/rosidl_generator_py/asv_control/msg/_goal_waypoint_s.c.o\x1b[0m\n'}
+[7.586362] (asv_control) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_py.dir/rosidl_generator_py/asv_control/msg/_obstacle_danger_s.c.o\x1b[0m\n'}
+[7.587294] (asv_control) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_py.dir/rosidl_generator_py/asv_control/msg/_world_relative_state_s.c.o\x1b[0m\n'}
+[7.588598] (asv_control) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_py.dir/rosidl_generator_py/asv_control/msg/_body_velocities_s.c.o\x1b[0m\n'}
+[7.589673] (asv_control) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/asv_control__rosidl_generator_py.dir/rosidl_generator_py/asv_control/msg/_tau_s.c.o\x1b[0m\n'}
+[7.614589] (-) TimerEvent: {}
+[7.714891] (-) TimerEvent: {}
+[7.812043] (asv_control) StdoutLine: {'line': b'[ 86%] \x1b[32m\x1b[1mLinking C shared library libasv_control__rosidl_generator_py.so\x1b[0m\n'}
+[7.814990] (-) TimerEvent: {}
+[7.859931] (asv_control) StdoutLine: {'line': b'[ 86%] Built target asv_control__rosidl_generator_py\n'}
+[7.880225] (asv_control) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/asv_control_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/asv_control/_asv_control_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[7.882644] (asv_control) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/asv_control_s__rosidl_typesupport_c.dir/rosidl_generator_py/asv_control/_asv_control_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[7.884356] (asv_control) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/asv_control_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/asv_control/_asv_control_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[7.915097] (-) TimerEvent: {}
+[8.015366] (-) TimerEvent: {}
+[8.038107] (asv_control) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/asv_control/asv_control_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.046017] (asv_control) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/asv_control/asv_control_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.051962] (asv_control) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/asv_control/asv_control_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.076929] (asv_control) StdoutLine: {'line': b'[ 93%] Built target asv_control_s__rosidl_typesupport_introspection_c\n'}
+[8.077308] (asv_control) StdoutLine: {'line': b'[ 93%] Built target asv_control_s__rosidl_typesupport_fastrtps_c\n'}
+[8.077430] (asv_control) StdoutLine: {'line': b'[ 93%] Built target asv_control_s__rosidl_typesupport_c\n'}
+[8.115496] (-) TimerEvent: {}
+[8.215819] (-) TimerEvent: {}
+[8.316108] (-) TimerEvent: {}
+[8.416538] (-) TimerEvent: {}
+[8.516881] (-) TimerEvent: {}
+[8.617163] (-) TimerEvent: {}
+[8.717486] (-) TimerEvent: {}
+[8.817883] (-) TimerEvent: {}
+[8.918312] (-) TimerEvent: {}
+[9.018752] (-) TimerEvent: {}
+[9.119189] (-) TimerEvent: {}
+[9.219627] (-) TimerEvent: {}
+[9.320046] (-) TimerEvent: {}
+[9.420471] (-) TimerEvent: {}
+[9.520874] (-) TimerEvent: {}
+[9.621297] (-) TimerEvent: {}
+[9.721722] (-) TimerEvent: {}
+[9.822172] (-) TimerEvent: {}
+[9.922592] (-) TimerEvent: {}
+[10.023020] (-) TimerEvent: {}
+[10.123429] (-) TimerEvent: {}
+[10.223859] (-) TimerEvent: {}
+[10.324272] (-) TimerEvent: {}
+[10.424684] (-) TimerEvent: {}
+[10.525111] (-) TimerEvent: {}
+[10.625520] (-) TimerEvent: {}
+[10.725950] (-) TimerEvent: {}
+[10.826384] (-) TimerEvent: {}
+[10.926802] (-) TimerEvent: {}
+[11.027078] (-) TimerEvent: {}
+[11.127489] (-) TimerEvent: {}
+[11.227893] (-) TimerEvent: {}
+[11.328292] (-) TimerEvent: {}
+[11.428699] (-) TimerEvent: {}
+[11.529070] (-) TimerEvent: {}
+[11.629417] (-) TimerEvent: {}
+[11.729728] (-) TimerEvent: {}
+[11.830048] (-) TimerEvent: {}
+[11.930368] (-) TimerEvent: {}
+[12.030673] (-) TimerEvent: {}
+[12.130955] (-) TimerEvent: {}
+[12.231224] (-) TimerEvent: {}
+[12.331598] (-) TimerEvent: {}
+[12.431972] (-) TimerEvent: {}
+[12.532384] (-) TimerEvent: {}
+[12.632793] (-) TimerEvent: {}
+[12.733140] (-) TimerEvent: {}
+[12.833463] (-) TimerEvent: {}
+[12.933819] (-) TimerEvent: {}
+[13.034090] (-) TimerEvent: {}
+[13.134400] (-) TimerEvent: {}
+[13.234671] (-) TimerEvent: {}
+[13.334939] (-) TimerEvent: {}
+[13.435200] (-) TimerEvent: {}
+[13.531067] (asv_control) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking CXX executable waypoint_manager\x1b[0m\n'}
+[13.535291] (-) TimerEvent: {}
+[13.635572] (-) TimerEvent: {}
+[13.732715] (asv_control) StdoutLine: {'line': b'[ 94%] Built target waypoint_manager\n'}
+[13.735677] (-) TimerEvent: {}
+[13.836055] (-) TimerEvent: {}
+[13.936384] (-) TimerEvent: {}
+[14.036642] (-) TimerEvent: {}
+[14.136907] (-) TimerEvent: {}
+[14.237168] (-) TimerEvent: {}
+[14.337470] (-) TimerEvent: {}
+[14.437768] (-) TimerEvent: {}
+[14.538039] (-) TimerEvent: {}
+[14.638320] (-) TimerEvent: {}
+[14.738628] (-) TimerEvent: {}
+[14.838917] (-) TimerEvent: {}
+[14.939187] (-) TimerEvent: {}
+[15.039587] (-) TimerEvent: {}
+[15.055146] (asv_control) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable pid_controller\x1b[0m\n'}
+[15.139827] (-) TimerEvent: {}
+[15.240118] (-) TimerEvent: {}
+[15.317243] (asv_control) StdoutLine: {'line': b'[ 95%] Built target pid_controller\n'}
+[15.340248] (-) TimerEvent: {}
+[15.440643] (-) TimerEvent: {}
+[15.540916] (-) TimerEvent: {}
+[15.641179] (-) TimerEvent: {}
+[15.685894] (asv_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jfetko/bard/vlm-cbf/src/asv_control/src/state_estimator.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid StateEstimator::\x1b[01;32m\x1b[Kimu_callback\x1b[m\x1b[K(const sensor_msgs::msg::Imu&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[15.686123] (asv_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/jfetko/bard/vlm-cbf/src/asv_control/src/state_estimator.cpp:33:56:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kmsg\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-parameter\x1b[m\x1b[K]\n'}
+[15.686233] (asv_control) StderrLine: {'line': b'   33 |         void imu_callback(\x1b[01;35m\x1b[Kconst sensor_msgs::msg::Imu &msg\x1b[m\x1b[K) {\n'}
+[15.686327] (asv_control) StderrLine: {'line': b'      |                           \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[15.705515] (asv_control) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable state_estimator\x1b[0m\n'}
+[15.741317] (-) TimerEvent: {}
+[15.841727] (-) TimerEvent: {}
+[15.942016] (-) TimerEvent: {}
+[15.996404] (asv_control) StdoutLine: {'line': b'[ 96%] Built target state_estimator\n'}
+[16.042127] (-) TimerEvent: {}
+[16.142426] (-) TimerEvent: {}
+[16.242815] (-) TimerEvent: {}
+[16.343081] (-) TimerEvent: {}
+[16.443381] (-) TimerEvent: {}
+[16.543781] (-) TimerEvent: {}
+[16.644045] (-) TimerEvent: {}
+[16.744455] (-) TimerEvent: {}
+[16.837041] (asv_control) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking CXX executable safe_controller\x1b[0m\n'}
+[16.844671] (-) TimerEvent: {}
+[16.944929] (-) TimerEvent: {}
+[17.045229] (-) TimerEvent: {}
+[17.145650] (-) TimerEvent: {}
+[17.166673] (asv_control) StdoutLine: {'line': b'[ 97%] Built target safe_controller\n'}
+[17.245895] (-) TimerEvent: {}
+[17.346157] (-) TimerEvent: {}
+[17.446553] (-) TimerEvent: {}
+[17.546840] (-) TimerEvent: {}
+[17.647232] (-) TimerEvent: {}
+[17.747630] (-) TimerEvent: {}
+[17.847927] (-) TimerEvent: {}
+[17.850897] (asv_control) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking CXX executable gemma_vision_node\x1b[0m\n'}
+[17.948034] (-) TimerEvent: {}
+[18.048346] (-) TimerEvent: {}
+[18.148764] (-) TimerEvent: {}
+[18.249073] (-) TimerEvent: {}
+[18.333799] (asv_control) StdoutLine: {'line': b'[ 98%] Built target gemma_vision_node\n'}
+[18.349269] (-) TimerEvent: {}
+[18.380051] (asv_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable thrust_allocator\x1b[0m\n'}
+[18.449505] (-) TimerEvent: {}
+[18.549868] (-) TimerEvent: {}
+[18.650152] (-) TimerEvent: {}
+[18.660343] (asv_control) StdoutLine: {'line': b'[100%] Built target thrust_allocator\n'}
+[18.676469] (asv_control) CommandEnded: {'returncode': 0}
+[18.677478] (asv_control) JobProgress: {'identifier': 'asv_control', 'progress': 'install'}
+[18.690890] (asv_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control'], 'cwd': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/4697-0-pop-os_TIME67268', 'GZ_SIM_SYSTEM_PLUGIN_PATH': '/home/jfetko/bard/vlm-cbf/install/lib', 'USER': 'jfetko', 'GZ_SIM_RESOURCE_PATH': '/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models/tmp:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_phase2:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds/2023_practice:/home/jfetko/bard/vlm-cbf/install/share/vrx_gz/worlds:/home/jfetko/bard/vlm-cbf/install/share/wamv_description/models:/home/jfetko/bard/vlm-cbf/install/share/vrx_gazebo/models:/home/jfetko/bard/vlm-cbf/install/share/:/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'STM32CubeMX_PATH': '/home/jfetko/STM32CubeMX', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jfetko/bard/vlm-cbf/install/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib::/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib:/opt/gurobi1300/linux64/lib', 'HOME': '/home/jfetko', 'OLDPWD': '/home/jfetko/bard/vlm-cbf/src', 'LESS': '-R', 'DESKTOP_SESSION': 'gnome', 'NVM_BIN': '/home/jfetko/.nvm/versions/node/v22.16.0/bin', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ZSH': '/home/jfetko/.oh-my-zsh', 'LSCOLORS': 'Gxfxcxdxbxegedabagacad', 'NVM_INC': '/home/jfetko/.nvm/versions/node/v22.16.0/include/node', 'GRB_LICENSE_FILE': '/home/jfetko/gurobi.lic', 'GTK_MODULES': 'gail:atk-bridge', 'PAGER': 'less', 'ROS_PYTHON_VERSION': '3', 'MANAGERPID': '4267', 'SYSTEMD_EXEC_PID': '4697', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'P9K_TTY': 'old', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5651', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'COLORTERM': 'truecolor', 'LIBVIRT_DEFAULT_URI': 'qemu:///system', 'NVM_DIR': '/home/jfetko/.nvm', 'QT_QPA_PLATFORMTHEME': 'qt5ct', 'ROS_DISTRO': 'jazzy', 'COLCON_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install', 'LOGNAME': 'jfetko', 'JOURNAL_STREAM': '10:40078', '_P9K_SSH_TTY': '/dev/pts/0', '_': '/usr/bin/colcon', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'ROS_VERSION': '2', 'USERNAME': 'jfetko', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.nvm/versions/node/v22.16.0/bin:/home/jfetko/tools/nvim-linux64/bin:/home/jfetko/.juliaup/bin:/usr/lib/ccache:/home/jfetko/aerpaw/ardupilot/Tools/autotest:/opt/gcc-arm-none-eabi-10-2020-q4-major/bin:/home/jfetko/.cargo/bin:/home/jfetko/.local/bin:/home/jfetko/bin:/home/jfetko/tools/nvim-linux64/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin:/opt/gurobi1300/linux64/bin', 'SESSION_MANAGER': 'local/pop-os:@/tmp/.ICE-unix/4652,unix/pop-os:/tmp/.ICE-unix/4652', 'INVOCATION_ID': '61f8c7e0931e4c46b34e0c986f42e8f9', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'GNOME', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'XDG_SESSION_DESKTOP': 'gnome', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy', 'TERMINATOR_UUID': 'urn:uuid:9fab84b9-f7b2-4057-b731-7df8890b864e', 'SHELL': '/usr/bin/zsh', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'gnome', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'P9K_SSH': '0', 'QT_IM_MODULE': 'ibus', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'LC_ALL': 'en_US.UTF-8', 'PWD': '/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control', 'XDG_DATA_DIRS': '/usr/share/gnome:/home/jfetko/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-gnome:/etc/xdg', '_P9K_TTY': '/dev/pts/0', 'NVM_CD_FLAGS': '-q', 'GUROBI_HOME': '/opt/gurobi1300/linux64', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/jfetko/bard/vlm-cbf/install/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/jfetko/bard/vlm-cbf/install:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[18.703839] (asv_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[18.704122] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/gps_subscriber\n'}
+[18.707952] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/gps_subscriber" to ""\n'}
+[18.708285] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/state_estimator\n'}
+[18.714465] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/state_estimator" to ""\n'}
+[18.714762] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/thrust_allocator\n'}
+[18.724570] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/thrust_allocator" to ""\n'}
+[18.725108] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/pid_controller\n'}
+[18.736256] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/pid_controller" to ""\n'}
+[18.736801] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/waypoint_manager\n'}
+[18.741451] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/waypoint_manager" to ""\n'}
+[18.741717] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/safe_controller\n'}
+[18.747752] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/safe_controller" to ""\n'}
+[18.747877] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/gemma_vision_node\n'}
+[18.750251] (-) TimerEvent: {}
+[18.751934] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/asv_control/gemma_vision_node" to ""\n'}
+[18.752239] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/ament_index/resource_index/rosidl_interfaces/asv_control\n'}
+[18.752298] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/BodyVelocities.json\n'}
+[18.752340] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/WorldRelativeState.json\n'}
+[18.752380] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/GoalWaypoint.json\n'}
+[18.752418] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/Tau.json\n'}
+[18.752456] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/ObstacleDanger.json\n'}
+[18.752529] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.752567] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.752604] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/rosidl_generator_c__visibility_control.h\n'}
+[18.752672] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/obstacle_danger.h\n'}
+[18.752709] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.752750] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__description.c\n'}
+[18.752785] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__type_support.h\n'}
+[18.752821] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__type_support.c\n'}
+[18.752856] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__struct.h\n'}
+[18.752890] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__description.c\n'}
+[18.752926] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__description.c\n'}
+[18.752961] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__type_support.h\n'}
+[18.752996] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__functions.h\n'}
+[18.753143] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__functions.h\n'}
+[18.753247] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__functions.c\n'}
+[18.753293] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__functions.h\n'}
+[18.753331] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__functions.h\n'}
+[18.753369] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__functions.c\n'}
+[18.753407] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__description.c\n'}
+[18.753443] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__type_support.h\n'}
+[18.753479] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__type_support.h\n'}
+[18.753515] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__type_support.c\n'}
+[18.753551] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__struct.h\n'}
+[18.753601] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__type_support.c\n'}
+[18.753637] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__functions.c\n'}
+[18.753671] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__type_support.c\n'}
+[18.753706] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__struct.h\n'}
+[18.753747] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__functions.h\n'}
+[18.753781] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__struct.h\n'}
+[18.753816] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__description.c\n'}
+[18.753903] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__type_support.h\n'}
+[18.753958] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__struct.h\n'}
+[18.754003] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__functions.c\n'}
+[18.754039] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__functions.c\n'}
+[18.754074] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__type_support.c\n'}
+[18.754110] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/world_relative_state.h\n'}
+[18.754145] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/tau.h\n'}
+[18.754181] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/body_velocities.h\n'}
+[18.754216] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/goal_waypoint.h\n'}
+[18.754250] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/library_path.sh\n'}
+[18.754286] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/library_path.dsv\n'}
+[18.754321] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_generator_c.so\n'}
+[18.754356] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_generator_c.so" to ""\n'}
+[18.754391] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.754424] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.754468] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[18.754525] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.754560] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__rosidl_typesupport_fastrtps_c.h\n'}
+[18.754596] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__rosidl_typesupport_fastrtps_c.h\n'}
+[18.754630] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__rosidl_typesupport_fastrtps_c.h\n'}
+[18.754664] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__rosidl_typesupport_fastrtps_c.h\n'}
+[18.754700] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__rosidl_typesupport_fastrtps_c.h\n'}
+[18.754737] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_fastrtps_c.so\n'}
+[18.754772] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[18.754807] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.754841] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.754885] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[18.754946] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/world_relative_state.hpp\n'}
+[18.754990] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/obstacle_danger.hpp\n'}
+[18.755025] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.755059] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__builder.hpp\n'}
+[18.755110] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__struct.hpp\n'}
+[18.755144] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__struct.hpp\n'}
+[18.755185] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__builder.hpp\n'}
+[18.755219] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__builder.hpp\n'}
+[18.755253] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__traits.hpp\n'}
+[18.755287] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__struct.hpp\n'}
+[18.755321] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__type_support.hpp\n'}
+[18.755371] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__struct.hpp\n'}
+[18.755409] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__type_support.hpp\n'}
+[18.755444] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__traits.hpp\n'}
+[18.755478] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__traits.hpp\n'}
+[18.755512] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__traits.hpp\n'}
+[18.755546] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__type_support.hpp\n'}
+[18.755580] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__builder.hpp\n'}
+[18.755613] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__struct.hpp\n'}
+[18.755647] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__type_support.hpp\n'}
+[18.755681] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__builder.hpp\n'}
+[18.755715] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__type_support.hpp\n'}
+[18.755816] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__traits.hpp\n'}
+[18.755953] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/tau.hpp\n'}
+[18.755990] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/body_velocities.hpp\n'}
+[18.756023] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/goal_waypoint.hpp\n'}
+[18.756057] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.756090] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.756122] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[18.756153] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.756187] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/dds_fastrtps\n'}
+[18.756220] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.756254] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.756341] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.756376] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.756412] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[18.756457] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[18.756489] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[18.756523] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.756557] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.756589] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.756623] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__rosidl_typesupport_introspection_c.h\n'}
+[18.756657] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__type_support.c\n'}
+[18.756691] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__rosidl_typesupport_introspection_c.h\n'}
+[18.756726] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__rosidl_typesupport_introspection_c.h\n'}
+[18.756762] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__type_support.c\n'}
+[18.756796] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__type_support.c\n'}
+[18.756828] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__type_support.c\n'}
+[18.756861] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__rosidl_typesupport_introspection_c.h\n'}
+[18.756895] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__rosidl_typesupport_introspection_c.h\n'}
+[18.756929] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__type_support.c\n'}
+[18.756963] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[18.757006] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_introspection_c.so\n'}
+[18.757066] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_introspection_c.so" to ""\n'}
+[18.757104] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_c.so\n'}
+[18.757139] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_c.so" to ""\n'}
+[18.757173] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control\n'}
+[18.757207] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg\n'}
+[18.757242] (asv_control) StdoutLine: {'line': b'-- Up-to-date: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail\n'}
+[18.757275] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__type_support.cpp\n'}
+[18.757309] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.757356] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.757391] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__type_support.cpp\n'}
+[18.757422] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/world_relative_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.757455] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/goal_waypoint__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.757488] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__type_support.cpp\n'}
+[18.757531] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/obstacle_danger__rosidl_typesupport_introspection_cpp.hpp\n'}
+[18.757562] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/body_velocities__type_support.cpp\n'}
+[18.757593] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/include/asv_control/asv_control/msg/detail/tau__type_support.cpp\n'}
+[18.757631] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_introspection_cpp.so\n'}
+[18.757665] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[18.757699] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_cpp.so\n'}
+[18.757736] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_typesupport_cpp.so" to ""\n'}
+[18.757784] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/pythonpath.sh\n'}
+[18.757822] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/pythonpath.dsv\n'}
+[18.757857] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control-0.0.0-py3.12.egg-info\n'}
+[18.757919] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[18.757956] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[18.757993] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[18.758047] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[18.758083] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control\n'}
+[18.758117] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/_asv_control_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[18.758152] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_c.so\n'}
+[18.758196] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.758246] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/_asv_control_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[18.758282] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg\n'}
+[18.758317] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_obstacle_danger_s.c\n'}
+[18.758366] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_world_relative_state.py\n'}
+[18.758408] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_tau_s.c\n'}
+[18.758442] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_goal_waypoint.py\n'}
+[18.758476] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/__init__.py\n'}
+[18.758520] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_obstacle_danger.py\n'}
+[18.758568] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_tau.py\n'}
+[18.758602] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_world_relative_state_s.c\n'}
+[18.758636] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_goal_waypoint_s.c\n'}
+[18.758684] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_body_velocities_s.c\n'}
+[18.758725] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_body_velocities.py\n'}
+[18.758761] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/__init__.py\n'}
+[18.758802] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_introspection_c.so\n'}
+[18.758835] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/_asv_control_s.ep.rosidl_typesupport_c.c\n'}
+[18.798295] (asv_control) StdoutLine: {'line': b"Listing '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control'...\n"}
+[18.798443] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/__init__.py'...\n"}
+[18.798500] (asv_control) StdoutLine: {'line': b"Listing '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg'...\n"}
+[18.798549] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/__init__.py'...\n"}
+[18.798596] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_body_velocities.py'...\n"}
+[18.798642] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_goal_waypoint.py'...\n"}
+[18.798686] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_obstacle_danger.py'...\n"}
+[18.798738] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_tau.py'...\n"}
+[18.798786] (asv_control) StdoutLine: {'line': b"Compiling '/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/msg/_world_relative_state.py'...\n"}
+[18.803821] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[18.804051] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[18.804200] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_introspection_c.so\n'}
+[18.804257] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[18.804309] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_c.so\n'}
+[18.804378] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/python3.12/site-packages/asv_control/asv_control_s__rosidl_typesupport_c.so" to ""\n'}
+[18.804435] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_generator_py.so\n'}
+[18.804498] (asv_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jfetko/bard/vlm-cbf/src/asv_control/install/lib/libasv_control__rosidl_generator_py.so" to ""\n'}
+[18.804548] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust\n'}
+[18.804596] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/build.rs\n'}
+[18.804662] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/src\n'}
+[18.804708] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/src/lib.rs\n'}
+[18.804761] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/src/msg.rs\n'}
+[18.804806] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/src/msg\n'}
+[18.804853] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/src/msg/rmw.rs\n'}
+[18.804912] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/rust/Cargo.toml\n'}
+[18.804957] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/BodyVelocities.idl\n'}
+[18.805003] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/WorldRelativeState.idl\n'}
+[18.805048] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/GoalWaypoint.idl\n'}
+[18.805094] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/Tau.idl\n'}
+[18.805158] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/ObstacleDanger.idl\n'}
+[18.805203] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/BodyVelocities.msg\n'}
+[18.805248] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/WorldRelativeState.msg\n'}
+[18.805292] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/GoalWaypoint.msg\n'}
+[18.805336] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/Tau.msg\n'}
+[18.805398] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/msg/ObstacleDanger.msg\n'}
+[18.805441] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch\n'}
+[18.805486] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch/test.launch.py\n'}
+[18.805532] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch/__pycache__\n'}
+[18.805576] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch/__pycache__/test.launch.cpython-312.pyc\n'}
+[18.805639] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch/env.launch.py\n'}
+[18.805687] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control//launch/nav.launch.py\n'}
+[18.805737] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/ament_index/resource_index/package_run_dependencies/asv_control\n'}
+[18.805782] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/ament_index/resource_index/parent_prefix_path/asv_control\n'}
+[18.805845] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/ament_prefix_path.sh\n'}
+[18.805892] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/ament_prefix_path.dsv\n'}
+[18.805945] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/path.sh\n'}
+[18.805990] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/environment/path.dsv\n'}
+[18.806035] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/local_setup.bash\n'}
+[18.806096] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/local_setup.sh\n'}
+[18.806142] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/local_setup.zsh\n'}
+[18.806187] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/local_setup.dsv\n'}
+[18.806242] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/package.dsv\n'}
+[18.806286] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/ament_index/resource_index/packages/asv_control\n'}
+[18.806332] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_generator_cExport.cmake\n'}
+[18.806387] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_generator_cExport-noconfig.cmake\n'}
+[18.806445] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[18.806492] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[18.806552] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_generator_cppExport.cmake\n'}
+[18.806598] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[18.806657] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[18.806712] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_introspection_cExport.cmake\n'}
+[18.806760] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[18.806818] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_cExport.cmake\n'}
+[18.806870] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[18.806914] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[18.806973] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[18.807018] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_cppExport.cmake\n'}
+[18.807069] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_control__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[18.807130] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_generator_pyExport.cmake\n'}
+[18.807176] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/export_asv_control__rosidl_generator_pyExport-noconfig.cmake\n'}
+[18.807235] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/rosidl_cmake-extras.cmake\n'}
+[18.807281] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[18.807339] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[18.807387] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[18.807445] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[18.807498] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[18.807545] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[18.807604] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[18.807660] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_controlConfig.cmake\n'}
+[18.807706] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/cmake/asv_controlConfig-version.cmake\n'}
+[18.807763] (asv_control) StdoutLine: {'line': b'-- Installing: /home/jfetko/bard/vlm-cbf/src/asv_control/install/share/asv_control/package.xml\n'}
+[18.809187] (asv_control) CommandEnded: {'returncode': 0}
+[18.823214] (asv_control) JobEnded: {'identifier': 'asv_control', 'rc': 0}
+[18.823616] (-) EventReactorShutdown: {}

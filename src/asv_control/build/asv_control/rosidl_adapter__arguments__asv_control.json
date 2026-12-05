@@ -1,0 +1,10 @@
+{
+  "package_name": "asv_control",
+  "non_idl_tuples": [
+    "/home/jfetko/bard/vlm-cbf/src/asv_control:msg/BodyVelocities.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control:msg/WorldRelativeState.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control:msg/GoalWaypoint.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control:msg/Tau.msg",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control:msg/ObstacleDanger.msg"
+  ]
+}

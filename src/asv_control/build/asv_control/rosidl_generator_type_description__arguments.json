@@ -1,0 +1,11 @@
+{
+  "package_name": "asv_control",
+  "output_dir": "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_generator_type_description/asv_control",
+  "idl_tuples": [
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/BodyVelocities.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/WorldRelativeState.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/GoalWaypoint.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/Tau.idl",
+    "/home/jfetko/bard/vlm-cbf/src/asv_control/build/asv_control/rosidl_adapter/asv_control:msg/ObstacleDanger.idl"
+  ]
+}
