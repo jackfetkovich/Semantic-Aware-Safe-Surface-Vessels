@@ -10,15 +10,6 @@ from launch_ros.substitutions import FindPackageShare
 
 def generate_launch_description():
     return LaunchDescription([
-        DeclareLaunchArgument(
-            'waypoints',
-            description='Ordered world-frame x/y pairs, e.g. [10.0, 5.0, 20.0, -3.0]',
-        ),
-        DeclareLaunchArgument(
-            'tolerance',
-            default_value='1.0',
-            description='Distance in meters at which to advance to the next waypoint',
-        ),
         IncludeLaunchDescription(
             PathJoinSubstitution([
                 FindPackageShare('vrx_gz'),
@@ -36,26 +27,6 @@ def generate_launch_description():
         ),
         Node(
             package='asv_control',
-            executable='thrust_allocator',
-        ),
-        Node(
-            package='asv_control',
             executable='state_estimator',
-        ),
-        Node(
-            package='asv_control',
-            executable='pid_controller',
-        ),
-        Node(
-            package='asv_control',
-            executable='safe_controller',
-        ),
-        Node(
-            package='asv_control',
-            executable='waypoint_manager',
-            parameters=[{
-                'waypoints': ParameterValue(LaunchConfiguration('waypoints'), value_type=List[float]),
-                'tolerance': ParameterValue(LaunchConfiguration('tolerance'), value_type=float),
-            }],
         ),
     ])

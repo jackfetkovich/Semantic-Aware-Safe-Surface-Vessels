@@ -210,8 +210,8 @@ class SafeController : public rclcpp::Node {
         double X_u_bar = 72.4;
 
         //cbf parameters
-        double k1 = 2.0;
-        double k2 = 2.0;
+        double k1 = 0.6;
+        double k2 = 0.6;
         double xo = -532.0;
         double yo = 180.0;
         double r  = 2.0;
