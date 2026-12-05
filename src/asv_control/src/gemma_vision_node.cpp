@@ -105,6 +105,14 @@ private:
             {"minimum", 0.0},
             {"maximum", 10.0}
         }},
+        {"object_description", {
+            {"type", "string"},
+            {"description", "Describe the visible obstacle with the highest potential collision severity, including its likely identity and physical characteristics."}
+        }},
+        {"potential_consequences", {
+            {"type", "string"},
+            {"description", "Explain the credible physical consequences of directly colliding with the obstacle, considering any hazards suggested by its appearance."}
+        }},
     }},
     {"required", {"detected_obstacle", "danger"}},
     {"additionalProperties", false}
@@ -157,8 +165,9 @@ private:
           {"think", false},
           {"keep_alive", "30m"},
           {"options", {
-              {"num_predict", 100},
-              {"num_ctx", 4096}
+              {"num_predict", 1024},
+              {"num_ctx", 4096},
+              {"temperature", 0.2}
           }}
       };
       const std::string body = request.dump();
@@ -205,13 +214,25 @@ private:
 
       bool detected = answer.at("detected_obstacle").get<bool>();
       double danger = answer.at("danger").get<double>();
+      std::string object = answer.at("object_description").get<std::string>();
+      std::string consequences = answer.at("potential_consequences").get<std::string>();
 
       RCLCPP_INFO(
         get_logger(),
-        "Detected: %s | danger: %.3f",
+        "Detected: %s | danger: %.3f\n"
+        "Object: %s\n"
+        "Consequences: %s",
         detected ? "true": "false",
-        danger
+        danger,
+        object.c_str(),
+        consequences.c_str()
       );
+
+    // RCLCPP_INFO(
+    //   get_logger(),
+    //   "Gemma response:\n%s",
+    //   content.c_str()
+    // );
 
       asv_control::msg::ObstacleDanger output;
       output.detected = detected;

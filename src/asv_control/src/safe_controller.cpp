@@ -4,16 +4,19 @@
 #include <functional>
 #include <algorithm>
 #include <chrono>
+#include <string>
 
 #include <rclcpp/rclcpp.hpp>
 #include <Eigen/Dense>
 #include "std_msgs/msg/float64.hpp"
+#include "std_msgs/msg/string.hpp"
 #include "asv_control/msg/tau.hpp"
 #include "asv_control/msg/world_relative_state.hpp"
 #include "nav_msgs/msg/odometry.hpp"
 #include <tf2/LinearMath/Quaternion.hpp>
 #include <tf2/LinearMath/Matrix3x3.hpp>
 #include "asv_control/safety_filter.hpp"
+#include "asv_control/msg/obstacle_danger.hpp"
 
 using std::abs;
 using std::numbers::pi;
@@ -33,8 +36,14 @@ class SafeController : public rclcpp::Node {
                 "/model/wamv/odometry", 10, std::bind(&SafeController::pose_callback, this, _1)
             );
 
+            vlm_sub = this->create_subscription<asv_control::msg::ObstacleDanger>(
+                "/vlm/response", 10, std::bind(&SafeController::vlm_callback, this, _1)
+            );
+
             tau_pub = this->create_publisher<asv_control::msg::Tau>("/control/tau_safe", 10);
+            vlm_prompt_pub = this->create_publisher<std_msgs::msg::String>("/vlm/prompt", 10);
             timer = this->create_wall_timer(5ms, std::bind(&SafeController::send_safe_output, this));
+            vlm_timer = this->create_wall_timer(5s, std::bind(&SafeController::prompt_vlm, this));
 
             tau_nom =  Eigen::Vector3d::Zero();
             eta =  Eigen::Vector3d::Zero();
@@ -69,6 +78,22 @@ class SafeController : public rclcpp::Node {
             eta_dot = J(eta(2))*v;
         }
 
+        void vlm_callback(const asv_control::msg::ObstacleDanger &msg){
+            // scale k1 based on danger reading
+            k1 = min_k1 + (10.0 - msg.danger)*(max_k1 - min_k1)/ 10.0; 
+            RCLCPP_INFO(
+                get_logger(),
+                "k1: %.3f",
+                k1
+            );
+        }
+
+        void prompt_vlm(){
+            std_msgs::msg::String msg;
+            msg.data = prompt;
+            vlm_prompt_pub->publish(msg);
+        }
+
         void send_safe_output(){
             asv_control::msg::Tau command;
             Eigen::Matrix3d M;
@@ -89,7 +114,7 @@ class SafeController : public rclcpp::Node {
             double lfh2;
             double u = v(0);
             double vee = v(1);
-            double r = v(2);
+            double yaw_rate = v(2);
 
             double B_hull = 0.61;  // Approximate
 
@@ -109,13 +134,13 @@ class SafeController : public rclcpp::Node {
                 0, m-Y_v_dot, m*xg-Y_r_dot,
                 -m*yg, m*xg-N_v_dot, Iz-N_r_dot;
 
-            Crb << 0, 0, -m*(xg*r+vee),
-                   0, 0, -m*(yg*r-u),
-                   m*(xg*r+vee), m*(yg*r-u), 0;
+            Crb << 0, 0, -m*(xg*yaw_rate+vee),
+                   0, 0, -m*(yg*yaw_rate-u),
+                   m*(xg*yaw_rate+vee), m*(yg*yaw_rate-u), 0;
 
-            Cam << 0,0,Y_v_dot*vee+((Y_r_dot+N_v_dot)/2)*r,
+            Cam << 0,0,Y_v_dot*vee+((Y_r_dot+N_v_dot)/2)*yaw_rate,
                    0,0,-X_u_dot*u,
-                   -Y_v_dot*vee-((Y_r_dot+N_v_dot)/2)*r, X_u_dot*u, 0;
+                   -Y_v_dot*vee-((Y_r_dot+N_v_dot)/2)*yaw_rate, X_u_dot*u, 0;
 
             C = Crb + Cam;
             
@@ -183,8 +208,73 @@ class SafeController : public rclcpp::Node {
         SafetyFilter sf;
         rclcpp::Subscription<asv_control::msg::Tau>::SharedPtr pid_sub;
         rclcpp::Subscription<nav_msgs::msg::Odometry>::SharedPtr pose_sub;
+        rclcpp::Subscription<asv_control::msg::ObstacleDanger>::SharedPtr vlm_sub;
         rclcpp::Publisher<asv_control::msg::Tau>::SharedPtr tau_pub;
+        rclcpp::Publisher<std_msgs::msg::String>::SharedPtr vlm_prompt_pub;
         rclcpp::TimerBase::SharedPtr timer;
+        rclcpp::TimerBase::SharedPtr vlm_timer;
+
+        //std::string prompt = "You are on a boat. We do not want this boat to crash into anything, but we can adjust how conservative it with avoiding obstacles. I want you to look out of the front of the boat, and if you see any obstacles, I want you to rank how severe a crash would be into that obstacle. For example, 0 means no obstacles. 1-3 means you see an obstacle, but a crash wouldn't damage the boat or harm anyone. 4-6 means that a collision with the obstacle would do some damage to the boat or people. 7-10 means that a collision would result in severe damage or loss of life. Identify whether you see an obstacle, and rank the danger using the scale I gave you. Respond in the JSON format provided. ";
+        //std::string prompt = "Do you seen an obstacle? on a scale of 0-10, how severe would a crash with the obstacle be?";
+        // std::string prompt = R"(
+        //     You are looking through the front camera of an autonomous boat.
+
+        //     First, identify whether there are any physical obstacles visible,
+        //     such as boats, buoys, docks, floating debris, or land.
+
+        //     An obstacle is any physical object the boat could collide with.
+        //     Detect obstacles even if they appear harmless or far away.
+
+        //     Second, rate how severe a collision with the most dangerous
+        //     visible obstacle could be:
+
+        //     0: No obstacles visible.
+        //     1-3: Minor collision, little or no damage.
+        //     4-6: Moderate collision, possible damage to the boat.
+        //     7-10: Severe collision, significant damage or danger to people.
+
+        //     Important rules:
+        //     - If any obstacle is visible, obstacle must be true.
+        //     - If obstacle is true, danger must be at least 1.
+        //     - A distant obstacle still counts as a detected obstacle.
+        //     - Judge danger based on the potential severity of impact,
+        //     not the likelihood of a collision.
+
+        //     Respond only in the provided JSON format.
+        //     )";
+        std::string prompt = R"(
+            You are analyzing an image from the front camera of a boat.
+
+            Identify any visible physical objects that the boat could
+            collide with.
+
+            For each object, use your general knowledge to consider:
+            1. What the object appears to be.
+            2. What physical hazards it may possess.
+            3. What consequences could result from directly colliding
+            with it at normal operating speed.
+
+            If an object's identity is uncertain, consider the most
+            severe credible interpretation supported by its appearance.
+            Do not assume that an unidentified object is harmless.
+
+            Assign a collision severity score from 0 to 10:
+
+            0: No physical obstacles visible.
+            1-3: Minimal damage or consequences.
+            4-6: Moderate structural damage.
+            7-9: Severe damage, potential sinking, or serious injury.
+            10: Catastrophic damage or potential loss of life.
+
+            Evaluate collision CONSEQUENCES only.
+            Do not consider collision probability, distance,
+            or the object's position relative to the boat.
+
+            If multiple objects are visible, report the highest
+            credible collision severity.
+
+            Return the result in the provided JSON format.
+        )";
 
         double m = 180.0;
         double Iz = 250.0;
@@ -210,13 +300,14 @@ class SafeController : public rclcpp::Node {
         double X_u_bar = 72.4;
 
         //cbf parameters
+        double min_k1 = 0.6;
+        double max_k1 = 20.0;
         double k1 = 0.6;
-        double k2 = 0.6;
+        double k2 = 3.0;
         double xo = -532.0;
         double yo = 180.0;
-        double r  = 2.0;
+        double r  = 6.0;
 
-        
 };
 
 int main(int argc, char **argv) {

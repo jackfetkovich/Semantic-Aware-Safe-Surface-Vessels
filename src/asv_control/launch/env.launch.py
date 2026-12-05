@@ -1,13 +1,30 @@
 
+import os
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription
+from launch.actions import IncludeLaunchDescription, SetEnvironmentVariable
 from launch.substitutions import PathJoinSubstitution
 from launch_ros.actions import Node
 from launch_ros.substitutions import FindPackageShare
 
 
+
 def generate_launch_description():
+    model_path = os.path.expanduser(
+        '~/bard/vlm-cbf/src/custom_world/models'
+    )
+
+    existing_path = os.environ.get('GZ_SIM_RESOURCE_PATH', '')
+
+    resource_path = (
+        model_path + os.pathsep + existing_path
+        if existing_path else model_path
+    )
+
     return LaunchDescription([
+        SetEnvironmentVariable(
+            name='GZ_SIM_RESOURCE_PATH',
+            value=resource_path
+        ),
         IncludeLaunchDescription(
             PathJoinSubstitution([
                 FindPackageShare('vrx_gz'),
