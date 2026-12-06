@@ -107,6 +107,7 @@ ament_target_dependencies(safe_controller
 
 ament_target_dependencies(waypoint_manager
   rclcpp
+  std_msgs
 )
 
 ament_target_dependencies(gemma_vision_node 

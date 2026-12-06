@@ -114,7 +114,7 @@ private:
             {"description", "Explain the credible physical consequences of directly colliding with the obstacle, considering any hazards suggested by its appearance."}
         }},
     }},
-    {"required", {"detected_obstacle", "danger"}},
+    {"required", {"detected_obstacle", "danger", "object_description", "potential_consequences"}},
     {"additionalProperties", false}
   };
 

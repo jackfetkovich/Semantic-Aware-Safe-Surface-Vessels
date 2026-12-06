@@ -50,6 +50,11 @@ class StateEstimator : public rclcpp::Node {
             eta << msg.pose.pose.position.x , msg.pose.pose.position.y, yaw;
             v << msg.twist.twist.linear.x, msg.twist.twist.linear.y, msg.twist.twist.angular.z;
             eta_dot = J(eta(2))*v;
+
+            // double x_dist = -532 - eta(0);
+            // double y_dist = 180 - eta(1);
+            // double distance = std::sqrt(x_dist*x_dist + y_dist*y_dist);
+            // RCLCPP_INFO(get_logger(), "Distance: %f", distance);
         }
 
         void state_pub_callback(){

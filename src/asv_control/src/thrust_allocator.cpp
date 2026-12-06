@@ -34,6 +34,7 @@ class ThrustAllocator : public rclcpp::Node {
             right_pos_pub = this->create_publisher<std_msgs::msg::Float64>("/wamv/thrusters/right/pos", 10);
             left_pos_pub = this->create_publisher<std_msgs::msg::Float64>("/wamv/thrusters/left/pos", 10);
 
+            thrust_debug_pub = this->create_publisher<asv_control::msg::Tau>("/debug/true_thrust", 10);
             timer = this->create_wall_timer(10ms, std::bind(&ThrustAllocator::allocate_thrust, this));
         }
 
@@ -94,6 +95,31 @@ class ThrustAllocator : public rclcpp::Node {
             right_thrust_pub->publish(r_thrust_msg);
             left_pos_pub->publish(l_pos_msg);
             right_pos_pub->publish(r_pos_msg);
+
+            // Back-calculate actual generalized thrust
+            Eigen::Vector4d f_actual;
+
+            f_actual << u(0) * std::cos(u(2)),
+                        u(0) * std::sin(u(2)),
+                        u(1) * std::cos(u(3)),
+                        u(1) * std::sin(u(3));
+
+            Eigen::Vector3d tau_actual;
+
+            tau_actual(0) = f_actual(0) + f_actual(2);
+            tau_actual(1) = f_actual(1) + f_actual(3);
+            tau_actual(2) = -1.027135 * f_actual(0)
+                            -2.373776 * f_actual(1)
+                            +1.027135 * f_actual(2)
+                            -2.373776 * f_actual(3);
+
+            asv_control::msg::Tau dbg_msg;
+            dbg_msg.tx = tau_actual(0);
+            dbg_msg.ty = tau_actual(1);
+            dbg_msg.mz = tau_actual(2);
+
+            thrust_debug_pub->publish(dbg_msg);
+
         }
 
         void thrust_cb(const asv_control::msg::Tau &msg){
@@ -115,6 +141,7 @@ class ThrustAllocator : public rclcpp::Node {
         rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr left_thrust_pub;
         rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr right_pos_pub;
         rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr left_pos_pub;
+        rclcpp::Publisher<asv_control::msg::Tau>::SharedPtr thrust_debug_pub;
         rclcpp::TimerBase::SharedPtr timer;
 };
 

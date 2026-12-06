@@ -18,9 +18,10 @@ SafetyFilter::SafetyFilter(): env(), model(env){
     GRBQuadExpr obj = 0;
 
     // add vars
-    for(int i = 0; i<3; i++){
-        tau[i] = model.addVar(-3000.0, 3000.0, 0.0, GRB_CONTINUOUS, "tau_" + std::to_string(i));
-    }
+    tau[0] = model.addVar(-GRB_INFINITY, GRB_INFINITY, 0.0, GRB_CONTINUOUS, "tau_0");
+    tau[1] = model.addVar(-GRB_INFINITY, GRB_INFINITY, 0.0, GRB_CONTINUOUS, "tau_1");
+    tau[2] = model.addVar(-GRB_INFINITY, GRB_INFINITY, 0.0, GRB_CONTINUOUS, "tau_2");
+
 
     for(int i = 0; i < 3; i ++){
         tau_errors[i] = tau[i] - tau_nom(i);
@@ -39,7 +40,7 @@ SafetyFilter::SafetyFilter(): env(), model(env){
     model.update();
 }
 
-Eigen::Vector3d SafetyFilter::get_safe_control(double k2, double h2, double lfh2, Eigen::RowVector3d lgh2, Eigen::Vector3d tau_nom){
+Eigen::Vector3d SafetyFilter::get_safe_control(double k2, double h2, double lfh2, Eigen::RowVector3d lgh2, Eigen::Vector3d tau_nom, const rclcpp::Logger &logger){
 
 
     double b = -lfh2 - k2 * h2;
@@ -59,6 +60,17 @@ Eigen::Vector3d SafetyFilter::get_safe_control(double k2, double h2, double lfh2
     cbf_constr.set(GRB_DoubleAttr_RHS, b);
 
     model.optimize();
+
+    int status = model.get(GRB_IntAttr_Status);
+
+    if (status != GRB_OPTIMAL) {
+        RCLCPP_ERROR(
+            logger,
+            "SafetyFilter optimization failed! Status: %d, h2: %.3f, b: %.3f, lgh2(0): %.3f, lgh2(1): %.3f, lgh2(2): %.3f",
+            status, h2, b, lgh2(0), lgh2(1), lgh2(2)
+        );
+        throw std::runtime_error("SafetyFilter optimization failed");
+    }
 
     Eigen::Vector3d output = Eigen::Vector3d::Zero();
     for(int i = 0; i < 3; i++){

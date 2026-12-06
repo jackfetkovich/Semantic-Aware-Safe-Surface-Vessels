@@ -6,9 +6,8 @@
 #include <memory>
 #include <stdexcept>
 #include <vector>
-
 #include <rclcpp/rclcpp.hpp>
-
+#include <std_msgs/msg/float64.hpp>
 #include "asv_control/msg/goal_waypoint.hpp"
 #include "asv_control/msg/world_relative_state.hpp"
 
@@ -46,7 +45,9 @@ public:
         state_sub = create_subscription<asv_control::msg::WorldRelativeState>(
             "/state/worldrelative", 10, std::bind(&WaypointManager::state_callback, this, _1)
         );
+        duration_pub = this->create_publisher<std_msgs::msg::Float64>("/mission/duration", 10);
         timer = create_wall_timer(200ms, std::bind(&WaypointManager::publish_waypoint, this));
+        mission_start = std::chrono::steady_clock::now();
     }
 
 private:
@@ -73,6 +74,23 @@ private:
         if (current_waypoint + 1 == waypoints.size()) {
             route_complete = true;
             RCLCPP_INFO(get_logger(), "Reached final waypoint. It remains the active goal.");
+            auto mission_end = std::chrono::steady_clock::now();
+
+            double duration = std::chrono::duration<double>(
+                mission_end - mission_start
+            ).count();
+
+            std_msgs::msg::Float64 msg;
+            msg.data = duration;
+
+            duration_pub->publish(msg);
+
+            RCLCPP_INFO(
+                get_logger(),
+                "Mission completed in %.3f seconds",
+                duration
+            );
+            
             return;
         }
 
@@ -89,6 +107,8 @@ private:
     rclcpp::Publisher<asv_control::msg::GoalWaypoint>::SharedPtr goal_pub;
     rclcpp::Subscription<asv_control::msg::WorldRelativeState>::SharedPtr state_sub;
     rclcpp::TimerBase::SharedPtr timer;
+    rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr duration_pub;
+    std::chrono::steady_clock::time_point mission_start;
 };
 
 int main(int argc, char *argv[]) {

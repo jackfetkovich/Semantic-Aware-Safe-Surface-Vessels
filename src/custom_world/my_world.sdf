@@ -377,9 +377,6 @@
           </wavefield>
         </plugin>
     </include>
-
-    
-
     <!-- The posts for securing the WAM-V -->
     <include>
       <name>post_0</name>

@@ -50,4 +50,16 @@ def generate_launch_description():
             executable='state_estimator',
             output='screen'
         ),
+        Node(
+            package='asv_control',
+            executable='pid_controller',
+        ),
+        Node(
+            package='asv_control',
+            executable='safe_controller',
+        ),
+        Node(
+            package='asv_control',
+            executable='gemma_vision_node'
+        )
     ])

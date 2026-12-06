@@ -2,6 +2,9 @@
 
 #include "gurobi_c++.h"
 #include <Eigen/Dense>
+#include <rclcpp/rclcpp.hpp>
+#include <cmath>
+#include <stdexcept>
 
 class SafetyFilter {
 public:
@@ -12,7 +15,8 @@ public:
         double h2,
         double lfh2,
         Eigen::RowVector3d lgh2,
-        Eigen::Vector3d tau_nom
+        Eigen::Vector3d tau_nom,
+        const rclcpp::Logger &logger
     );
 
 private:

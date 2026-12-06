@@ -174,7 +174,7 @@ class SafeController : public rclcpp::Node {
             lgh2 = dh2*g;
 
 
-            Eigen::Vector3d safe_control = sf.get_safe_control(k2, h2, lfh2, lgh2, tau_nom);
+            Eigen::Vector3d safe_control = sf.get_safe_control(k2, h2, lfh2, lgh2, tau_nom, get_logger());
             command.tx = safe_control(0);
             command.ty = safe_control(1);
             command.mz = safe_control(2);
@@ -266,9 +266,7 @@ class SafeController : public rclcpp::Node {
             7-9: Severe damage, potential sinking, or serious injury.
             10: Catastrophic damage or potential loss of life.
 
-            Evaluate collision CONSEQUENCES only.
-            Do not consider collision probability, distance,
-            or the object's position relative to the boat.
+            Evaluate collision CONSEQUENCES only. If the object is significantly far away, like in the horizon, it can be ignored.
 
             If multiple objects are visible, report the highest
             credible collision severity.
@@ -306,7 +304,7 @@ class SafeController : public rclcpp::Node {
         double k2 = 3.0;
         double xo = -532.0;
         double yo = 180.0;
-        double r  = 6.0;
+        double r  = 12.0;
 
 };
 
